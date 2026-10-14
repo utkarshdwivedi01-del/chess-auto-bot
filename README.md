@@ -234,7 +234,7 @@ Open an **Issue** for a bug or feature request, or submit a **Pull Request** wit
 
 ## ⚠️ Responsible Use
 
-This project is for **education, experimentation, and environments where automation is permitted**.
+NOTE- This project is for **education, experimentation, and environments where automation is permitted**.
 
 Do not use automated move execution to gain an unfair advantage on online chess platforms. Always follow the rules of the platform or application you are using.
 
